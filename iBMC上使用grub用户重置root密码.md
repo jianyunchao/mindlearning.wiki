@@ -16,7 +16,7 @@
 
 ![image](https://github.com/user-attachments/assets/d695db0f-4e02-452a-8572-e8f9468e4df1)
 
-### 5、【可选】当正常启动无法进入启动项选择时，在这个自检页面下方读秒结束后进入黑屏马上按一下“Esc”键（多按会跳过进入grub命令行）
+### 5、【可选】当正常启动无法进入启动项选择时，在这个自检页面下方读秒结束后进入黑屏马上按一下“Esc”键（多按会跳过进入grub命令行，实在不行按方向键上下选择）
 
 ![image](https://github.com/user-attachments/assets/fb2a3213-7187-4c13-a229-4b2bb3b0c259)
 
